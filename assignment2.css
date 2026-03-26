@@ -1,0 +1,125 @@
+
+.container {
+    max-width: 840px;
+    margin: 0 auto;
+}
+.container > div {
+    margin: 20px auto;
+}
+
+.intro {
+    text-align: center;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+.i-am, .i-like {
+    text-align: center;
+}
+.about-list {
+    list-style: none;
+    padding: 0;
+    color: #555; 
+}
+
+
+.projects-heading {
+    text-align: center;
+}
+.projects-grid {
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+.projects-image {
+    justify-self: center;
+    padding: 4%;
+    width: 300px;
+    height: auto;
+    border-radius: 10px; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: all ease-in-out .2s;
+}
+
+.projects-image:hover {
+    filter: brightness(0.8);
+    transform: scale(1.02);
+}
+
+
+.links-and-contact {
+    display: grid;
+    grid-template-columns: 30% 70%;
+}
+.links {
+    justify-self: center;
+}
+.links-list {
+    list-style: none;
+    padding: 0;
+}
+form {
+    width: 250px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+.submit-button-wrapper {
+    margin: 20px 0;
+    background-color: #1abc9c; 
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.map {
+    text-align: center;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+body {
+    font-family: 'Noto Sans', sans-serif;
+    background-color: #e3dbef; 
+    color: #2c3e50;
+}
+h1, h2, h3, h4 {
+    font-family: 'Roboto Mono', monospace;
+    color: #16a085; 
+}
+
+.profile-picture {
+    width: 150px;
+    border-radius: 50%;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    transition: all ease-in-out .2s;
+}
+.profile-picture:hover {
+    box-shadow: 0 8px 12px rgba(26, 188, 156, 0.5); 
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(0,0,0,0), rgba(22, 160, 133, 0.75), rgba(0,0,0,0));
+}
+
+.projects-image-wrapper {
+    position: relative;
+    justify-self: center;
+}
+.projects-image-wrapper > h4 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    visibility: hidden;
+    z-index: 2;
+}
+.projects-image-wrapper:hover > h4 {
+    visibility: visible;
+}
